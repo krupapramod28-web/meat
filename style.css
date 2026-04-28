@@ -1,0 +1,77 @@
+@keyframes shake {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-100px, 20px); }
+  40% { transform: translate(20px, -20px); }
+  60% { transform: translate(-20px, -100px); }
+  80% { transform: translate(20px, 20px); }
+  100% { transform: translate(0, 0); }
+}
+
+@keyframes shift {
+  0% { transform: translate(0, 0); }
+  50% {transform: translate(1000px, 0) };
+  100% { transform: translate(-1000px, 0); }
+}
+
+body {
+  background-image: url("https://uploads.onecompiler.io/44mqbfquj/44mqafydm/OIP%20(1).webp");
+}
+
+p {
+  color:#FFC0CB;
+}
+
+h1 {
+  background:#0000FF;
+  color: #FFC0CB;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: grey;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+  }
+  .btn:hover {
+    background-color: green;
+    animation: shift 1s infinite;
+
+
+
+  }
+  
+  .btn2 {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    animation: shift 0.5s infinite;
+  }
+  .btn2:hover {
+    background-color: #0056b3;
+  }
+  
+  .btn3 {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+  }
+  .btn3:hover {
+    background-color:  #8B0000;
+    font-size: 1px;
+    padding: 1px 1px;
+  }
+  
+  .momo {
+    animation: shake 0.1s infinite;
+  }
